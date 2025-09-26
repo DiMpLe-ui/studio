@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "badge-first-weigh-in",
+      "description": "An icon representing a first achievement or a check-in on a scale.",
+      "imageUrl": "https://images.unsplash.com/photo-1613826488249-b67eba609bed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzY2FsZSUyMG1lZGFsfGVufDB8fHx8MTc1ODg4Mjg2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scale medal"
+    },
+    {
+      "id": "badge-goal-setter",
+      "description": "An icon representing setting a target or goal.",
+      "imageUrl": "https://images.unsplash.com/photo-1577511425081-0ec68e1bd454?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0YXJnZXQlMjBhcnJvd3xlbnwwfHx8fDE3NTg4ODI4NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "target arrow"
+    },
+    {
+      "id": "badge-consistent-logger-5",
+      "description": "An icon representing consistency, with the number 5.",
+      "imageUrl": "https://images.unsplash.com/photo-1694693715872-c25db9203075?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FsZW5kYXIlMjBjaGVja3xlbnwwfHx8fDE3NTg4Mzc2MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calendar check"
+    },
+    {
+      "id": "badge-consistent-logger-10",
+      "description": "An icon representing a higher level of consistency, with the number 10.",
+      "imageUrl": "https://images.unsplash.com/photo-1642489216436-4c5075b34d53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdGFyJTIwY2FsZW5kYXJ8ZW58MHx8fHwxNzU4ODgyODYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "star calendar"
+    },
+    {
+      "id": "badge-goal-achieved",
+      "description": "A trophy or medal icon representing achieving a goal.",
+      "imageUrl": "https://images.unsplash.com/photo-1642104744809-14b986179927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0cm9waHl8ZW58MHx8fHwxNzU4Nzk0NjYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trophy"
+    },
+    {
+      "id": "badge-perfect-week",
+      "description": "An icon representing a perfect streak for a week.",
+      "imageUrl": "https://images.unsplash.com/photo-1667750236622-3ccf0d0232bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsYXVyZWwlMjB3cmVhdGh8ZW58MHx8fHwxNzU4ODgyODYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laurel wreath"
+    }
+  ]
 }
